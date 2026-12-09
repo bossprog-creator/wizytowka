@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wizytówka osobista - Denys Chornobay, Developer">
+    <title>Denys Chornobay - Wizytówka</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        header, main, footer {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        header {
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #0056b3;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        figure {
+            margin: 0 0 15px 0;
+        }
+        img {
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #0056b3;
+        }
+        section {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+        }
+        address {
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <figure>
+            <figcaption>Denys Chornobay – Pasjonat technologii webowych</figcaption>
+        </figure>
+        <h1>Denys Chornobay</h1>
+        <p>uczeń &amp; Początkujący Web Developer</p>
+
+        <nav aria-label="Główna nawigacja">
+            <ul>
+                <li><a href="#o-mnie">O mnie</a></li>
+                <li><a href="#umiejetnosci">Umiejętności</a></li>
+                <li><a href="#doswiadczenie">Edukacja</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="o-mnie">
+            <h2>O mnie</h2>
+            <p>Cześć Nazywam się Denys i stawiam pierwsze kroki w świecie tworzenia stron internetowych. Interesuję się projektowaniem dostępnych i semantycznych interfejsów użytkownika</p>
+            <p>W wolnym czasie lubię eksperymentować z nowymi technologiami</p>
+        </section>
+
+        <section id="umiejetnosci">
+            <h2>Umiejętności</h2>
+            <ul>
+                <li><strong>HTML5:</strong> Tworzenie semantycznej struktury dokumentu</li>
+                <li><strong>CSS3:</strong> Podstawy stylowania</li>
+                <li><strong>Narzędzia:</strong> Visual Studio Code, podstawy systemu kontroli wersji Git.</li>
+                <li><strong>Języki obce:</strong> Język angielski na poziomie B2.</li>
+            </ul>
+        </section>
+
+        <section id="doswiadczenie">
+            <h2>Edukacja i Projekty</h2>
+            
+            <article>
+                <h3>technikum kierunek programisty</h3>
+                <p><time datetime="2026-9">wrzesień 2026</time> – obecnie</p>
+            </article>
+
+            <article>
+                <h3>Pierwszy projekt zaliczeniowy – Wizytówka HTML</h3>
+                <p><time datetime="2026-12">Grudzień 2026</time></p>
+                <p>Stworzenie semantycznej strony internetowej z wykorzystaniem dobrych praktyk kodu HTML5.</p>
+            </article>
+        </section>
+
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <p>Zapraszam do kontaktu drogą mailową lub telefoniczną:</p>
+            <address>
+                <p>E-mail: <a href="mailto:ktostam@example.com">denys.chornobay@example.com</a></p>
+                <p>Telefon: <a href="tel:+48123456789">+48 123 456 789</a></p>
+                <p>Lokalizacja: Poznań dębiec Polska</p>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <time datetime="2026">2026</time> Denys Chornobay. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+</body>
+</html>
